@@ -1,8 +1,5 @@
 .metadata/
 **/.metadata/
 .settings/
-.project
-.classpath
-.factorypath
 target/
 *.log
